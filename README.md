@@ -1,7 +1,6 @@
-![Header](./missa.jpeg)
+![Header](./.jpeg)
 
 <h2 align="center">Hi, I'm METALFF</h2>
-<h3 align="center">Backend Developer</h3>
 
 <p align="center">
   Building reliable backend systems with clean architecture.
