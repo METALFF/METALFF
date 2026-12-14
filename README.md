@@ -1,7 +1,5 @@
 ![METALFF Banner](./missa.jpeg)
 
-![METALFF](./banner.png)
-
 # METALFF
 
 **Backend Developer**
