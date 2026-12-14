@@ -1,3 +1,4 @@
+<img src="./header.jpeg" width="100%" />
 <h2 align="center">Hi, I'm METALFF</h2>
 
 <p align="center">
