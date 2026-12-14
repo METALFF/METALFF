@@ -1,5 +1,3 @@
-![Header](./header.jpeg)
-
 <h2 align="center">Hi, I'm METALFF</h2>
 
 <p align="center">
@@ -32,4 +30,4 @@ I enjoy designing backend architecture, solving problems and learning how real-w
 
 Inventory management system built with Node.js, TypeScript, Express.js, PostgreSQL and Prisma.
 
-[View Repository](https://github.com/METALFF/kursovya-api)
+[View Repository](https://github.com/METALFF/kursovaya-api)
