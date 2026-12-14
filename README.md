@@ -1,44 +1,54 @@
-![METALFF Banner](./missa.jpeg)
+![Header](./missa.jpeg)
 
-# METALFF
+<h2 align="center">Hi, I'm METALFF</h2>
+<h3 align="center">Backend Developer</h3>
 
-**Backend Developer**
-
-Building APIs and backend systems with clean architecture.
-
-### Tech Stack
-
-![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-111111?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-111111?style=flat-square&logo=prisma&logoColor=white)
-
-### Featured Project
-
-**Warehouse Management API**
-
-Inventory management system built with Node.js, TypeScript, Express, PostgreSQL and Prisma.
-
-[Repository →](https://github.com/METALFF)
+<p align="center">
+  Building reliable backend systems with clean architecture.
+</p>
 
 ---
 
-*Building. Learning. Improving.*
+<h3 align="center">About Me</h3>
 
+I'm a backend developer focused on building REST APIs and working with databases.
 
+Currently working with Node.js, TypeScript, Express.js and PostgreSQL.
 
-<!--
-**METALFF/METALFF** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I enjoy designing backend architecture, solving problems and learning how real-world systems work.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3 align="center">Tech Stack</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,express,postgres,prisma,docker,git,github&theme=dark" />
+</p>
+
+---
+
+<h3 align="center">Featured Project</h3>
+
+**Warehouse Management API**
+
+Inventory management system built with Node.js, TypeScript, Express.js, PostgreSQL and Prisma.
+
+[View Repository](https://github.com/METALFF)
+
+---
+
+<h3 align="center">GitHub Stats</h3>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=METALFF&show_icons=true&theme=github_dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=METALFF&theme=github-compact&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  <i>Build. Learn. Repeat.</i>
+</p>
