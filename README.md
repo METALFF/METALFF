@@ -15,4 +15,3 @@ Node.js · Express · PostgreSQL · Prisma
 ---
 
 [GitHub](https://github.com/METALFF)
-[Email](sirgaroma@gmail.com)
