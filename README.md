@@ -1,5 +1,3 @@
-![METALFF](./header.jpeg)
-
 # METALFF
 
 Backend Developer
